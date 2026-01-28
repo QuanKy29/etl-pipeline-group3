@@ -1,0 +1,10 @@
+# Chặn file chìa khóa (QUAN TRỌNG NHẤT)
+key.json
+
+# Chặn thư mục dữ liệu (Vì quá nặng)
+data/
+
+# Chặn thư mục môi trường ảo (Rác hệ thống)
+venv/
+__pycache__/
+.DS_Store
